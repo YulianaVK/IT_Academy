@@ -22,6 +22,6 @@ Tools: BigQuery (GCP), Looker Studio. Deliverables: PDF documentation + SQL scri
   "Sales Performance Monitor" (KPI scorecards, monthly revenue evolution, Top 10 products table)
 
 ## Deliverables
-- `Sprint4_Yuliana_VASSILEVA.sql` — all exercises with numbered headers (N1/N2/N3)
-- `Sprint4_Yuliana_VASSILEVA.pdf` — exercise-by-exercise documentation
 - `S4_N3_Ex3_Yuliana_VASSILEVA_Data_Studio.pdf` - Data Studio dashboard
+- `Sprint4_Yuliana_VASSILEVA.sql` — all exercises with numbered headers (N1/N2/N3)
+- `Sprint4_Yuliana_VASSILEVA.pdf` — exercise-by-exercise documentation, incl. Data Studio dasboard
